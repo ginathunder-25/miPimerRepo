@@ -1,4 +1,6 @@
 esto es un conflicto, linea original
 
 
+<<<<<<< HEAD
 segundo cambio desde main
+
